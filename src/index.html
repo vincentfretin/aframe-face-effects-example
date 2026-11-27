@@ -15,8 +15,13 @@
   <meta property="og:description" content="Get started with 8th Wall Face Effects! This A-Frame example attaches 3D glasses to the detected face and applies a tattoo to the generated face mesh.">
   <meta name="twitter:description" content="Get started with 8th Wall Face Effects! This A-Frame example attaches 3D glasses to the detected face and applies a tattoo to the generated face mesh.">
 
-  <script crossorigin="anonymous" src="./external/scripts/8frame-1.5.0.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/@8thwall/xrextras@1/dist/xrextras.js" crossorigin="anonymous"></script>
+  <!-- No favicon, avoids a 404 error in the console. -->
+  <link rel="icon" href="data:,">
+
+  <script crossorigin="anonymous" src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
+  <!-- XRExtras built from 8thwall/8thwall packages/xrextras with A-Frame 1.8 support, until it is
+       released. Then: https://cdn.jsdelivr.net/npm/@8thwall/xrextras@2/dist/xrextras.js -->
+  <script src="./external/scripts/xrextras/xrextras.js" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/@8thwall/landing-page@1/dist/landing-page.js" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/@8thwall/engine-binary@1/dist/xr.js" crossorigin="anonymous" async="true" data-preload-chunks="face"></script>
 </head>
